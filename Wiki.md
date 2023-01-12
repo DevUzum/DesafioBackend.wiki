@@ -14,18 +14,34 @@ Cadastro Cliente: POST - api/v1/cliente
 }`
 
 **Response**
-`{`
-  `"id": "3fa85f64-5717-4562-b3fc-2c963f66afa6"`
-`}`
+`{
+  "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+}`
 
 Obter Cotação Dólar: GET - api/v1/cliente/{id}/cotacao
 
 **Response**
-{
+`{
   "valorOriginal": 0,
   "valorComTaxa": 0
-}
+}`
 
 Obter Cotação Dólar Com Valor: PATCH - api/v1/cliente/{id}/cotacao
 
+**Request**
+`{
+  "valorCotadoEmReais": 0
+}`
+
+**Response**
+`{
+  "cliente": {
+    "nome": "string",
+    "email": "string",
+    "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+  },
+  "valorCotadoEmReais": 0,
+  "valorOriginal": 0,
+  "valorComTaxa": 0
+}`
 
