@@ -4,6 +4,8 @@ _Para começarmos é importante citar que este projeto tem como objetivo botar e
 
 O projeto em si tem 3 APIS:
 
+***
+
 Cadastro Cliente: POST - api/v1/cliente
 
 **Request**
