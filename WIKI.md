@@ -1,4 +1,4 @@
-# Bem-vindo ao DesafioBackend wiki!
+# Bem-vindo ao DesafioBackend Wiki!
 
 _Para começarmos é importante citar que este projeto tem como objetivo botar em prática todo o conhecimento obtido até agora e também verificar até onde cada DEV consegue ir com suas próprias pernas._
 
